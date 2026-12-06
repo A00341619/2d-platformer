@@ -21,7 +21,7 @@ public class Enemy_Manager : MonoBehaviour
     void Update()
     {
         // Kill the Game Object if the Enemy dies
-        if (itemLife.health <=0 && deathTriggered == true)
+        if (itemLife.health <=0 || deathTriggered == true)
         {
             // Trigger the Death Animation
             animator.SetBool("Death", true);
